@@ -1,0 +1,37 @@
+{
+  "base": "/fanfic-book/",
+  "home": {
+    "title": "Rak Fanfic GL",
+    "sections": [
+      { "id": "fanfic", "title": "Fanfic GL", "folder": "fanfic" }
+    ]
+  },
+  "groups": {
+    "caivi": { "section": "fanfic", "title": "Rak Fanfic Caitlyn/Vi (AO3)" },
+    "homumado": { "section": "fanfic", "title": "Rak Fanfic HomuMado (FanFiction.net)" },
+    "shiznat": { "section": "fanfic", "title": "Rak Fanfic ShizNat (FanFiction.net)" },
+    "saki": { "section": "fanfic", "title": "Rak Fanfic Saki (FanFiction.net)" },
+    "keqganyu": { "section": "fanfic", "title": "Rak Fanfic Keqing × Ganyu (AO3)" },
+    "eimiko": { "section": "fanfic", "title": "Rak Fanfic Ei × Yae Miko (AO3)" },
+    "pairgl": { "section": "fanfic", "title": "Pairing GL" }
+  },
+  "pages": [
+    { "group": "caivi", "folder": "fanfic", "title": "Rak Fanfic Caitlyn/Vi (beranda)", "id": "07bcb74c-79ac-4bcf-9ee7-cb1da85abd3b", "slug": "caivi-beranda", "file": "src/pages/fanfic/caivi-beranda.canvas.tsx" },
+    { "group": "caivi", "folder": "fanfic", "title": "Rak CaitVi 01", "id": "6a407096-f4ad-4c96-9f41-2b3d1e203bf0", "slug": "caivi-rak-01", "file": "src/pages/fanfic/caivi-rak-01.canvas.tsx" },
+    { "group": "caivi", "folder": "fanfic", "title": "Rak CaitVi 02", "id": "7060fa1d-4068-4560-b6f0-23cc9e7aa8c0", "slug": "caivi-rak-02", "file": "src/pages/fanfic/caivi-rak-02.canvas.tsx" },
+    { "group": "caivi", "folder": "fanfic", "title": "Rak CaitVi 03", "id": "e82e2225-8e71-4a49-bd19-c1ce480f3e18", "slug": "caivi-rak-03", "file": "src/pages/fanfic/caivi-rak-03.canvas.tsx" },
+    { "group": "caivi", "folder": "fanfic", "title": "Rak CaitVi 04", "id": "7cb6dec6-5d12-45b3-9dea-0b80fcdf7853", "slug": "caivi-rak-04", "file": "src/pages/fanfic/caivi-rak-04.canvas.tsx" },
+    { "group": "homumado", "folder": "fanfic", "title": "Rak Fanfic HomuMado (Madoka Magica)", "id": "21977756-50e1-40e4-a258-c6bf7b2fa2ba", "slug": "homumado", "file": "src/pages/fanfic/homumado.canvas.tsx" },
+    { "group": "shiznat", "folder": "fanfic", "title": "Rak Fanfic ShizNat (Mai-HiME)", "id": "3182cb77-3fa6-4269-a3ce-3bdc2080b6dd", "slug": "shiznat", "file": "src/pages/fanfic/shiznat.canvas.tsx" },
+    { "group": "saki", "folder": "fanfic", "title": "Rak Fanfic Saki (Yuri)", "id": "6ab0df63-310b-4df6-b42d-f578d7dbcffb", "slug": "saki", "file": "src/pages/fanfic/saki.canvas.tsx" },
+    { "group": "keqganyu", "folder": "fanfic", "title": "Rak Fanfic Keqing × Ganyu", "id": "91008904-d127-4beb-9def-e84f694f4a4d", "slug": "keqing-ganyu", "file": "src/pages/fanfic/keqing-ganyu.canvas.tsx" },
+    { "group": "eimiko", "folder": "fanfic", "title": "Rak Fanfic Ei × Yae Miko", "id": "6ed7ca86-d45e-46b7-90b4-1a4eb755daee", "slug": "ei-yae-miko", "file": "src/pages/fanfic/ei-yae-miko.canvas.tsx" },
+    { "group": "pairgl", "folder": "fanfic", "title": "Rak Fanfic Nanoha × Fate (Yuri)", "id": "9bd0014d-ce83-4093-8846-10cc12b90ba6", "slug": "nanoha-fate", "file": "src/pages/fanfic/nanoha-fate.canvas.tsx" },
+    { "group": "pairgl", "folder": "fanfic", "title": "Rak Fanfic Kotori × Umi (Yuri)", "id": "927ef6b8-3ba3-4f36-a927-2805384708fb", "slug": "kotori-umi", "file": "src/pages/fanfic/kotori-umi.canvas.tsx" },
+    { "group": "pairgl", "folder": "fanfic", "title": "Rak Fanfic Maki × Nico (Yuri)", "id": "edeac131-00b6-4d72-8052-0adc2b579549", "slug": "maki-nico", "file": "src/pages/fanfic/maki-nico.canvas.tsx" },
+    { "group": "pairgl", "folder": "fanfic", "title": "Rak Fanfic Yang × Blake (Yuri)", "id": "9f8ad4f9-65fb-4863-a2b2-40abcfc819d8", "slug": "yang-blake", "file": "src/pages/fanfic/yang-blake.canvas.tsx" },
+    { "group": "pairgl", "folder": "fanfic", "title": "Rak Fanfic Catra × Adora (Yuri)", "id": "25c078e2-9252-40c6-9b25-bb6fd3a5c703", "slug": "catra-adora", "file": "src/pages/fanfic/catra-adora.canvas.tsx" },
+    { "group": "pairgl", "folder": "fanfic", "title": "Rak Fanfic Korra × Asami (Yuri)", "id": "6b335d7f-4634-4a56-92e4-aa7add829c76", "slug": "korra-asami", "file": "src/pages/fanfic/korra-asami.canvas.tsx" },
+    { "group": "pairgl", "folder": "fanfic", "title": "Rak Fanfic Bubblegum × Marceline (Yuri)", "id": "52484f2f-5013-40df-a767-d46a5b6aed53", "slug": "bubblegum-marceline", "file": "src/pages/fanfic/bubblegum-marceline.canvas.tsx" }
+  ]
+}
