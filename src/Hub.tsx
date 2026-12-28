@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import LibraryFooter from "./LibraryFooter";
 
 const TITLE = "Rak Fanfic GL";
 const HEAD = "Rak Fanfic GL";
@@ -194,6 +195,7 @@ export default function Hub() {
           </div>
           <div className="bk-note">Katalog ini hanya memuat data singkat tiap fanfic. Isi ceritanya tidak disalin; untuk membaca, buka karya tersebut di situs sumbernya.</div>
         </footer>
+        <LibraryFooter />
       </div>
     </div>
   );

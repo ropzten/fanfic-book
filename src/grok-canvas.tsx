@@ -1,4 +1,5 @@
 import { useEffect, type ReactNode } from "react";
+import LibraryFooter from "./LibraryFooter";
 
 export {
   Fragment,
@@ -43,6 +44,7 @@ export function Page({
         kembali ke beranda
       </a>
       {children}
+      <LibraryFooter />
     </div>
   );
 }
