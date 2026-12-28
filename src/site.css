@@ -32,3 +32,72 @@ body {
   color: #0f172a;
   border-color: #94a3b8;
 }
+
+.library-footer {
+  padding: 0 8px 16px;
+  font-family: "Hiragino Sans", "Noto Sans JP", "Noto Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.bk-root > .library-footer {
+  padding: 0;
+}
+
+.library-footer-card {
+  border: 2px solid #bfe9e4;
+  border-radius: 18px;
+  background: #ffffff;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  color: #1f3b3a;
+  box-shadow: 0 4px 10px rgba(15, 157, 148, 0.1);
+}
+
+.library-footer-kicker {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ff7a6b;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.library-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 8px;
+}
+
+.library-footer-nav a {
+  color: #0b6f6a;
+}
+
+.library-footer-nav a:hover,
+.library-footer-nav a:focus-visible {
+  color: #0f9d94;
+}
+
+.library-footer-current {
+  color: #e2554a;
+}
+
+.library-footer-sep {
+  color: #5b7371;
+  font-weight: 700;
+}
+
+@media (min-width: 760px) {
+  .library-footer {
+    padding: 0 16px 18px;
+  }
+
+  .bk-root > .library-footer {
+    padding: 0;
+  }
+}
